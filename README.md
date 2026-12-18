@@ -4,7 +4,7 @@ Personal experiments with language models. Each write-up follows the questions, 
 
 ## [Can an AI tell it was built in the future?](ChatY2K/README.md)
 
-**ChatY2K · Relic-Y2K-20B-Chat · 19 December 2026**
+**[ChatY2K](https://www.gr.inc/releases/relic) · Relic-Y2K-20B-Chat · 19 December 2026**
 
 ChatY2K is told it’s 31 December 1999. Could its own conversational abilities give it a reason to question that date? I tried asking directly, changed the problem to a third-person puzzle, and eventually found myself asking a chatbot what colour the text was on its screen.
 
