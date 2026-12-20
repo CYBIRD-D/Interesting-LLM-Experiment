@@ -1,5 +1,7 @@
 # Interesting LLM Experiments
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 Personal experiments with language models. Each write-up follows the questions, the replies and the changes I made when a test didn’t measure what I thought it did.
 
 ## [Can an AI tell it was built in the future?](ChatY2K/README.md)
@@ -14,3 +16,5 @@ The archive contains 23 snapshots, including successive turns of the same conver
 
 
 With the help of 6.3 Astra design the questions.
+
+Original work by CYBIRD-D is licensed under [MITNC-1.0](./LICENSE). Third-party materials retain their original terms.
